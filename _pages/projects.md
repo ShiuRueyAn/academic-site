@@ -36,8 +36,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/hawkes.webp' | relative_url }}" aria-label="View full figure for jump-count probabilities under hawkes and poisson arrivals">
-    <img src="{{ '/assets/img/publication_preview/hawkes.webp' | relative_url }}" alt="Jump-count probabilities under Hawkes and Poisson arrivals">
+  <a href="{{ '/assets/img/publication_preview/hawkes.webp' | relative_url }}" aria-label="View the full Hawkes process diagram">
+    <img src="{{ '/assets/img/publication_preview/hawkes.webp' | relative_url }}" alt="Event count and intensity of a Hawkes process over time">
   </a>
   <div>
     <h2>Mathematical finance</h2>
