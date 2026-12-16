@@ -9,9 +9,16 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/academic-site/";
     },
-  },{id: "nav-publications",
+  },{id: "nav-research",
+          title: "Research",
+          description: "Selected projects in probability, economics, and control.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/academic-site/projects/";
+          },
+        },{id: "nav-publications",
           title: "Publications",
-          description: "Publications by category in reversed chronological order.",
+          description: "Journal articles, preprints, ongoing research, and conference presentations.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/academic-site/publications/";
@@ -87,7 +94,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/ruey-an-shiu", "_blank");
+          window.open("https://www.linkedin.com/in/ruey-an-shiu-02316b402", "_blank");
         },
       },{
       id: 'light-theme',
