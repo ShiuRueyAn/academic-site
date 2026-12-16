@@ -51,4 +51,4 @@ Here are some of the questions I have worked on across these fields.
 ## Professional Service
 
 - **Reviewer**, 2027 American Control Conference (ACC)
-- **Mentor**, [Paths to AI Research (PAIR)](https://www.csd.cmu.edu/news/pair-helps-students-find-their-place-in-ai-research), Carnegie Mellon University. I help undergraduates explore AI research and identify questions they would like to pursue.
+- **Mentor**, [Paths to AI Research (PAIR)](https://sites.google.com/andrew.cmu.edu/ai-mentoring), Carnegie Mellon University. I help undergraduates explore AI research and identify questions they would like to pursue.
