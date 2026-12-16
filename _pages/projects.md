@@ -36,8 +36,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/hawkes.webp' | relative_url }}" aria-label="View the full Hawkes process diagram">
-    <img src="{{ '/assets/img/publication_preview/hawkes.webp' | relative_url }}" alt="Event count and intensity of a Hawkes process over time">
+  <a href="{{ '/assets/img/publication_preview/hawkes-illustration.svg' | relative_url }}" aria-label="View the option pricing illustration">
+    <img src="{{ '/assets/img/publication_preview/hawkes-illustration.svg' | relative_url }}" alt="Clustered price jumps, coins and an option contract">
   </a>
   <div>
     <h2>Mathematical finance</h2>
@@ -47,8 +47,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/safety.svg' | relative_url }}" aria-label="Enlarge diagram showing a reachable set inside the safe region">
-    <img src="{{ '/assets/img/publication_preview/safety.svg' | relative_url }}" alt="A reachable set inside the safe region">
+  <a href="{{ '/assets/img/publication_preview/safety-illustration.svg' | relative_url }}" aria-label="View the safety certificate illustration">
+    <img src="{{ '/assets/img/publication_preview/safety-illustration.svg' | relative_url }}" alt="A clock and shield with stochastic paths representing memory and safety">
   </a>
   <div>
     <h2>Stochastic control</h2>
