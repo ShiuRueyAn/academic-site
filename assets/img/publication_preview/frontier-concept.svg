@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="1200" height="800" role="img" aria-labelledby="subject explanation" stroke-linejoin="round" stroke-linecap="round">
+  <title id="subject">Explaining an output shortfall</title>
+  <desc id="explanation">Two models explain the same shortfall with different shares of adverse noise and inefficiency. The bars are illustrative.</desc>
+  <rect width="480" height="320" fill="#fff9ef"/>
+  <text x="240" y="40" font-size="29" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Same output shortfall</text>
+  <path d="M117 93V67H450V93" fill="none" stroke="#053e4b" stroke-width="4"/>
+  <text x="62" y="138" font-size="23" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Model A</text>
+  <rect x="117" y="101" width="333" height="59" rx="8" fill="#ff8067" stroke="#053e4b" stroke-width="5"/>
+  <path d="M341 101H125Q117 101 117 109V152Q117 160 125 160H341Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="5"/>
+  <path d="M359 116l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M378 116l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M397 116l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M416 116l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M435 116l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <text x="62" y="222" font-size="23" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Model B</text>
+  <rect x="117" y="185" width="333" height="59" rx="8" fill="#ff8067" stroke="#053e4b" stroke-width="5"/>
+  <path d="M207 185H125Q117 185 117 193V236Q117 244 125 244H207Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="5"/>
+  <path d="M225 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M244 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M263 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M282 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M301 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M320 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M339 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M358 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M377 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M396 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M415 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <path d="M434 200l-10 29" fill="none" stroke="#ffdfc9" stroke-width="4"/>
+  <rect x="49" y="272" width="25" height="25" rx="5" fill="#0bbcb1" stroke="#053e4b" stroke-width="3"/>
+  <text x="86" y="294" font-size="25" fill="#053e4b" text-anchor="start" font-weight="700" font-family="Arial, Helvetica, sans-serif">Noise</text>
+  <rect x="210" y="272" width="25" height="25" rx="5" fill="#ff8067" stroke="#053e4b" stroke-width="3"/>
+  <path d="M227 278L219 291" fill="none" stroke="#fffefa" stroke-width="3"/>
+  <text x="247" y="294" font-size="25" fill="#053e4b" text-anchor="start" font-weight="700" font-family="Arial, Helvetica, sans-serif">Inefficiency</text>
+</svg>
