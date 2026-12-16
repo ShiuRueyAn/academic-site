@@ -31,7 +31,7 @@ I am a Ph.D. student in Electrical and Computer Engineering at [Carnegie Mellon 
 
 My research interests span probability, econometrics, control theory, and machine learning. I am particularly interested in how past events and interactions shape collective behavior, and how we can make reliable decisions when we observe only part of a system.
 
-[Curriculum vitae (PDF)]({{ '/assets/pdf/CV.pdf' | relative_url }}) · [Research]({{ '/projects/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }})
+[CV]({{ '/assets/pdf/CV.pdf' | relative_url }})
 
 ## Research
 
