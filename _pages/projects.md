@@ -25,8 +25,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/frontier.webp' | relative_url }}" aria-label="View full figure for noise and inefficiency densities in stochastic frontier models">
-    <img src="{{ '/assets/img/publication_preview/frontier.webp' | relative_url }}" alt="Noise and inefficiency densities in stochastic frontier models">
+  <a href="{{ '/assets/img/publication_preview/frontier.svg' | relative_url }}" aria-label="Enlarge diagram showing decomposition of a residual into noise and inefficiency">
+    <img src="{{ '/assets/img/publication_preview/frontier.svg' | relative_url }}" alt="Decomposition of a residual into noise and inefficiency">
   </a>
   <div>
     <h2>Econometrics</h2>
@@ -47,8 +47,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/safety.webp' | relative_url }}" aria-label="View full figure for safety probabilities over time for different memory lengths">
-    <img src="{{ '/assets/img/publication_preview/safety.webp' | relative_url }}" alt="Safety probabilities over time for different memory lengths">
+  <a href="{{ '/assets/img/publication_preview/safety.svg' | relative_url }}" aria-label="Enlarge diagram showing a reachable set inside the safe region">
+    <img src="{{ '/assets/img/publication_preview/safety.svg' | relative_url }}" alt="A reachable set inside the safe region">
   </a>
   <div>
     <h2>Stochastic control</h2>
