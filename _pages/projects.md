@@ -25,8 +25,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/frontier-families.svg' | relative_url }}" aria-label="Enlarge the noise and inefficiency distributions">
-    <img src="{{ '/assets/img/publication_preview/frontier-families.svg' | relative_url }}" alt="{{ site.data.illustration_alt['frontier-families.svg'] | escape }}">
+  <a href="{{ '/assets/img/publication_preview/frontier.svg' | relative_url }}" aria-label="Enlarge the diagram of noise and inefficiency relative to the production frontier">
+    <img src="{{ '/assets/img/publication_preview/frontier.svg' | relative_url }}" alt="{{ site.data.illustration_alt['frontier.svg'] | escape }}">
   </a>
   <div>
     <h2>Econometrics</h2>

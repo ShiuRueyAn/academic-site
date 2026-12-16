@@ -1,7 +1,7 @@
 alzheimers-concept.svg: "In a model of Alzheimer’s progression, two genetic risk levels can lead to different times for disease burden to reach the same threshold."
 cooperation-concept.svg: "A player drops a link to a defector and forms a new link to a cooperator."
 discovery-review.svg: "Aletheia produced 200 candidate solutions to 700 problems. Initial human grading identified 63 technically correct responses, of which 13 addressed the intended problem after expert evaluation."
-frontier-families.svg: "Three unit-variance noise distributions are paired with nine mean-one inefficiency distributions to form 27 models. The gray reference curve is the half-normal density."
+frontier.svg: "A positive noise shock raises potential output above the frontier. Inefficiency lowers observed output below it."
 hawkes-concept.svg: "Each jump raises the arrival intensity, which decays until the next jump. The jump-count distribution enters the option price."
 multiplex-concept.svg: "The same people interact with different neighbors online and in person. Switching between the two networks can change whether they reach consensus."
 safety-concept.svg: "Only recent states are available to the controller. Possible future paths can stay safe or cross the safety boundary."
