@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="1200" height="800" role="img" aria-labelledby="subject explanation" stroke-linejoin="round" stroke-linecap="round">
+  <title id="subject">From 700 Erdős problems to 13 meaningful correct responses</title>
+  <desc id="explanation">Aletheia produced 200 candidate solutions to 700 problems. Initial human grading identified 63 technically correct responses, of which 13 addressed the intended problem after expert evaluation.</desc>
+  <rect width="480" height="320" fill="#fff9ef"/>
+  <g transform="translate(105 138) rotate(0) scale(1)">
+  <path d="M-1-9H10V-19L24 0L10 19V9H-1Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="2.6"/>
+  </g>
+  <g transform="translate(225 138) rotate(0) scale(1)">
+  <path d="M-1-9H10V-19L24 0L10 19V9H-1Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="2.6"/>
+  </g>
+  <g transform="translate(345 138) rotate(0) scale(1)">
+  <path d="M-1-9H10V-19L24 0L10 19V9H-1Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="2.6"/>
+  </g>
+  <rect x="11" y="28" width="94" height="220" rx="12" fill="#afe8da" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(36 78) rotate(-13) scale(0.73)">
+  <rect x="-18" y="-21" width="36" height="44" rx="4" fill="#fffefa" stroke="#053e4b" stroke-width="3"/>
+  <text x="0" y="12" font-size="32" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">?</text>
+  </g>
+  <g transform="translate(80 78) rotate(12) scale(0.73)">
+  <rect x="-18" y="-21" width="36" height="44" rx="4" fill="#fffefa" stroke="#053e4b" stroke-width="3"/>
+  <text x="0" y="12" font-size="32" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">?</text>
+  </g>
+  <g transform="translate(58 71) rotate(0) scale(0.85)">
+  <rect x="-18" y="-21" width="36" height="44" rx="4" fill="#fffefa" stroke="#053e4b" stroke-width="3"/>
+  <text x="0" y="12" font-size="32" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">?</text>
+  </g>
+  <text x="58" y="150" font-size="41" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">700</text>
+  <text x="58" y="174" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Problems</text>
+  <rect x="131" y="41" width="94" height="194" rx="12" fill="#dcf5ed" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(160 79) rotate(-9) scale(0.88)">
+  <rect x="-18" y="-21" width="36" height="44" rx="4" fill="#fffefa" stroke="#053e4b" stroke-width="3"/>
+  <path d="M-10 1L-3 9L11-8" fill="none" stroke="#00786f" stroke-width="5"/>
+  </g>
+  <g transform="translate(196 79) rotate(9) scale(0.88)">
+  <rect x="-18" y="-21" width="36" height="44" rx="4" fill="#fffefa" stroke="#053e4b" stroke-width="3"/>
+  <path d="M-9-9L9 9M9-9L-9 9" fill="none" stroke="#b8402e" stroke-width="5"/>
+  </g>
+  <text x="178" y="150" font-size="41" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">200</text>
+  <text x="178" y="174" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Candidate</text>
+  <text x="178" y="193" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">solutions</text>
+  <rect x="251" y="53" width="94" height="170" rx="12" fill="#ffe4a4" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(298 86) rotate(0) scale(0.88)">
+  <rect x="-18" y="-21" width="36" height="44" rx="4" fill="#fffefa" stroke="#053e4b" stroke-width="3"/>
+  <path d="M-10 1L-3 9L11-8" fill="none" stroke="#00786f" stroke-width="5"/>
+  </g>
+  <text x="298" y="150" font-size="41" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">63</text>
+  <text x="298" y="174" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Correct</text>
+  <text x="298" y="193" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">responses</text>
+  <rect x="372" y="65" width="94" height="160" rx="12" fill="#ffd0bc" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(419 90) rotate(0) scale(0.75)">
+  <g transform="translate(0 0) rotate(0) scale(1)">
+  <circle cx="0" cy="0" r="22" fill="#00786f" stroke="#053e4b" stroke-width="4"/>
+  <path d="M-10 0L-3 7 11-8" fill="none" stroke="#fffefa" stroke-width="5"/>
+  </g>
+  </g>
+  <text x="419" y="150" font-size="41" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">13</text>
+  <text x="419" y="174" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Meaningful</text>
+  <text x="419" y="193" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">correct</text>
+  <text x="419" y="212" font-size="15.5" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">responses</text>
+  <path d="M118 168V255" fill="none" stroke="#053e4b" stroke-width="2.5"/>
+  <circle cx="118" cy="168" r="3" fill="#053e4b" stroke="none" stroke-width="6"/>
+  <text x="118" y="278" font-size="16.2" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Aletheia</text>
+  <text x="118" y="298" font-size="16.2" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">
+  </text>
+  <path d="M238 168V255" fill="none" stroke="#053e4b" stroke-width="2.5"/>
+  <circle cx="238" cy="168" r="3" fill="#053e4b" stroke="none" stroke-width="6"/>
+  <text x="238" y="278" font-size="16.2" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Initial human</text>
+  <text x="238" y="298" font-size="16.2" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">grading</text>
+  <path d="M358 168V255" fill="none" stroke="#053e4b" stroke-width="2.5"/>
+  <circle cx="358" cy="168" r="3" fill="#053e4b" stroke="none" stroke-width="6"/>
+  <text x="358" y="278" font-size="16.2" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Expert</text>
+  <text x="358" y="298" font-size="16.2" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">evaluation</text>
+</svg>
