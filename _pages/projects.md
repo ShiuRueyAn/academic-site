@@ -14,8 +14,8 @@ _styles: |
 ---
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/multiplex.webp' | relative_url }}" aria-label="View the full network diagram">
-    <img src="{{ '/assets/img/publication_preview/multiplex.webp' | relative_url }}" alt="Network of interconnected agents">
+  <a href="{{ '/assets/img/publication_preview/multiplex-concept.svg' | relative_url }}" aria-label="Enlarge the network switching diagram">
+    <img src="{{ '/assets/img/publication_preview/multiplex-concept.svg' | relative_url }}" alt="{{ site.data.illustration_alt['multiplex-concept.svg'] | escape }}">
   </a>
   <div>
     <h2>Network dynamics</h2>
@@ -25,8 +25,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/frontier.svg' | relative_url }}" aria-label="Enlarge diagram showing decomposition of a residual into noise and inefficiency">
-    <img src="{{ '/assets/img/publication_preview/frontier.svg' | relative_url }}" alt="Decomposition of a residual into noise and inefficiency">
+  <a href="{{ '/assets/img/publication_preview/frontier-concept.svg' | relative_url }}" aria-label="Enlarge the output shortfall diagram">
+    <img src="{{ '/assets/img/publication_preview/frontier-concept.svg' | relative_url }}" alt="{{ site.data.illustration_alt['frontier-concept.svg'] | escape }}">
   </a>
   <div>
     <h2>Econometrics</h2>
@@ -36,8 +36,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/hawkes-illustration.svg' | relative_url }}" aria-label="View the option pricing illustration">
-    <img src="{{ '/assets/img/publication_preview/hawkes-illustration.svg' | relative_url }}" alt="Clustered price jumps, coins and an option contract">
+  <a href="{{ '/assets/img/publication_preview/hawkes-concept.svg' | relative_url }}" aria-label="Enlarge the Hawkes option pricing diagram">
+    <img src="{{ '/assets/img/publication_preview/hawkes-concept.svg' | relative_url }}" alt="{{ site.data.illustration_alt['hawkes-concept.svg'] | escape }}">
   </a>
   <div>
     <h2>Mathematical finance</h2>
@@ -47,8 +47,8 @@ _styles: |
 </section>
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/safety-illustration.svg' | relative_url }}" aria-label="View the safety certificate illustration">
-    <img src="{{ '/assets/img/publication_preview/safety-illustration.svg' | relative_url }}" alt="A clock and shield with stochastic paths representing memory and safety">
+  <a href="{{ '/assets/img/publication_preview/safety-concept.svg' | relative_url }}" aria-label="Enlarge the stochastic safety diagram">
+    <img src="{{ '/assets/img/publication_preview/safety-concept.svg' | relative_url }}" alt="{{ site.data.illustration_alt['safety-concept.svg'] | escape }}">
   </a>
   <div>
     <h2>Stochastic control</h2>

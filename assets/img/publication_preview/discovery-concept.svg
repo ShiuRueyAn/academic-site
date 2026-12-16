@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="1200" height="800" role="img" aria-labelledby="subject explanation" stroke-linejoin="round" stroke-linecap="round">
+  <title id="subject">Checking AI solutions to Erdős problems</title>
+  <desc id="explanation">Gemini drafts candidate solutions. Mathematicians check the arguments for correctness and novelty.</desc>
+  <rect width="480" height="320" fill="#fff9ef"/>
+  <g transform="translate(94 136) rotate(0) scale(1)">
+  <path d="M0-66V-93" fill="none" stroke="#053e4b" stroke-width="7"/>
+  <circle cx="0" cy="-96" r="12" fill="#ff8067" stroke="#053e4b" stroke-width="6"/>
+  <rect x="-81" y="-33" width="162" height="51" rx="12" fill="#afe8da" stroke="#053e4b" stroke-width="6"/>
+  <rect x="-68" y="-67" width="136" height="119" rx="29" fill="#0bbcb1" stroke="#053e4b" stroke-width="6"/>
+  <rect x="-53" y="-45" width="106" height="62" rx="22" fill="#053e4b" stroke="#053e4b" stroke-width="6"/>
+  <circle cx="-25" cy="-16" r="9" fill="#fff9ef" stroke="none" stroke-width="6"/>
+  <circle cx="25" cy="-16" r="9" fill="#fff9ef" stroke="none" stroke-width="6"/>
+  <path d="M-14 33H14" fill="none" stroke="#053e4b" stroke-width="6"/>
+  <path d="M-57 105V90Q-56 54 0 54T57 90V105Z" fill="#afe8da" stroke="#053e4b" stroke-width="6"/>
+  <path d="M12 69H-12L2 83L-12 97H12" fill="none" stroke="#053e4b" stroke-width="6"/>
+  </g>
+  <g transform="translate(183 138) rotate(0) scale(1)">
+  <path d="M0 0H28m-12 -12l12 12 -12 12" fill="none" stroke="#053e4b" stroke-width="8"/>
+  </g>
+  <g transform="translate(294 137) rotate(0) scale(1)">
+  <rect x="-67" y="-101" width="120" height="163" rx="8" fill="#afe8da" stroke="#053e4b" stroke-width="6"/>
+  <rect x="-49" y="-83" width="120" height="165" rx="8" fill="#fffefa" stroke="#053e4b" stroke-width="6"/>
+  <path d="M-30-55H27M-30-33H48M-30-11H5M-30 12H17M-30 35H6M-30 56H30" fill="none" stroke="#7aa9ac" stroke-width="6"/>
+  <g transform="translate(55 -82) rotate(0) scale(0.82)">
+  <circle cx="0" cy="0" r="22" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <path d="M-8-8L8 8M-8 8L8-8" fill="none" stroke="#fffefa" stroke-width="5"/>
+  </g>
+  </g>
+  <path d="M388 170L449 238" fill="none" stroke="#053e4b" stroke-width="25"/>
+  <path d="M388 170L449 238" fill="none" stroke="#0bbcb1" stroke-width="11"/>
+  <circle cx="353" cy="144" r="61" fill="#afe8da" stroke="#053e4b" stroke-width="8"/>
+  <circle cx="353" cy="144" r="47" fill="#fffefa" stroke="none" stroke-width="6"/>
+  <path d="M324 143L346 164L385 124" fill="none" stroke="#00786f" stroke-width="12"/>
+  <text x="100" y="293" font-size="28" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">AI solutions</text>
+  <text x="348" y="293" font-size="28" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Expert review</text>
+</svg>

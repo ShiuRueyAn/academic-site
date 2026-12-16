@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="1200" height="800" role="img" aria-labelledby="subject explanation" stroke-linejoin="round" stroke-linecap="round">
+  <title id="subject">Switching between networks</title>
+  <desc id="explanation">The same people interact with different neighbors online and in person. Switching between the two networks can change whether they reach consensus.</desc>
+  <rect width="480" height="320" fill="#fff9ef"/>
+  <rect x="15" y="29" width="181" height="222" rx="25" fill="#afe8da" stroke="#053e4b" stroke-width="6"/>
+  <rect x="29" y="47" width="153" height="171" rx="11" fill="#fffefa" stroke="#053e4b" stroke-width="4"/>
+  <path d="M84 234H127" fill="none" stroke="#053e4b" stroke-width="6"/>
+  <path d="M317 29H435Q462 29 462 56V194Q462 217 438 217H370L324 249L330 217H312Q286 217 286 193V53Q286 29 317 29Z" fill="#dcf5ed" stroke="#053e4b" stroke-width="6"/>
+  <g transform="translate(211 113) rotate(0) scale(1)">
+  <path d="M0 0H58m-14 -14l14 14 -14 14" fill="none" stroke="#00786f" stroke-width="8"/>
+  </g>
+  <g transform="translate(269 157) rotate(180) scale(1)">
+  <path d="M0 0H58m-14 -14l14 14 -14 14" fill="none" stroke="#b8402e" stroke-width="8"/>
+  </g>
+  <g transform="translate(106 131) rotate(0) scale(1)">
+  <path d="M-44 44V-44H44V44" fill="none" stroke="#053e4b" stroke-width="7"/>
+  <g transform="translate(-44 -44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(44 -44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(-44 44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#ffd070" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#ffd070" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(44 44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#7aa9ac" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#7aa9ac" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  </g>
+  <g transform="translate(374 131) rotate(0) scale(1)">
+  <path d="M-44-44L44 44V-44L-44 44" fill="none" stroke="#053e4b" stroke-width="7"/>
+  <g transform="translate(-44 -44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(44 -44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(-44 44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#ffd070" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#ffd070" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(44 44) rotate(0) scale(0.68)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#7aa9ac" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#7aa9ac" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  </g>
+  <text x="106" y="296" font-size="28" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Online</text>
+  <text x="374" y="296" font-size="28" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">In person</text>
+</svg>

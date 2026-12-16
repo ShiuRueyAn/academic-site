@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="1200" height="800" role="img" aria-labelledby="subject explanation" stroke-linejoin="round" stroke-linecap="round">
+  <title id="subject">Partner switching in evolutionary games</title>
+  <desc id="explanation">A player drops a link to a defector and forms a new link to a cooperator.</desc>
+  <rect width="480" height="320" fill="#fff9ef"/>
+  <path d="M75 81L240 162L405 81M240 162V249M75 81L60 236L240 249L420 236L405 81" fill="none" stroke="#7aa9ac" stroke-width="6"/>
+  <path d="M75 81L240 249" fill="none" stroke="#b8402e" stroke-width="9" stroke-dasharray="12 15"/>
+  <path d="M240 249L405 81" fill="none" stroke="#053e4b" stroke-width="15"/>
+  <path d="M240 249L405 81" fill="none" stroke="#0bbcb1" stroke-width="7"/>
+  <g transform="translate(240 160) rotate(0) scale(0.66)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#afe8da" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#afe8da" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(60 236) rotate(0) scale(0.72)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#afe8da" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#afe8da" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(420 236) rotate(0) scale(0.72)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(75 82) rotate(0) scale(1.14)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(405 82) rotate(0) scale(1.14)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(240 242) rotate(0) scale(1.08)">
+  <circle cx="0" cy="0" r="37" fill="#fffefa" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-23 21C-21-4 21-4 23 21Q0 39-23 21Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="0" cy="-10" r="12" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <g transform="translate(156 164) rotate(0) scale(1)">
+  <circle cx="0" cy="0" r="22" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <path d="M-8-8L8 8M-8 8L8-8" fill="none" stroke="#fffefa" stroke-width="5"/>
+  </g>
+  <g transform="translate(323 164) rotate(0) scale(1)">
+  <circle cx="0" cy="0" r="22" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <path d="M-10 0L-3 7 11-8" fill="none" stroke="#fffefa" stroke-width="5"/>
+  </g>
+  <path d="M150 93Q240 27 330 93M305 94L330 93L325 68" fill="none" stroke="#053e4b" stroke-width="8"/>
+  <text x="75" y="26" font-size="25" fill="#b8402e" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Defector</text>
+  <text x="394" y="26" font-size="25" fill="#00786f" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Cooperator</text>
+  <text x="240" y="310" font-size="26" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Switching partners</text>
+</svg>

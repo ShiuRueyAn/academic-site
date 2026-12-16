@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="1200" height="800" role="img" aria-labelledby="subject explanation" stroke-linejoin="round" stroke-linecap="round">
+  <title id="subject">Genetic risk and time to threshold</title>
+  <desc id="explanation">In a model of Alzheimer’s progression, two genetic risk levels can lead to different times for disease burden to reach the same threshold.</desc>
+  <rect width="480" height="320" fill="#fff9ef"/>
+  <g transform="translate(78 80) rotate(0) scale(1)">
+  <path d="M-48-57C-48-11 46-12 46 38M46-57C46-11-48-12-48 38" fill="none" stroke="#053e4b" stroke-width="13"/>
+  <path d="M-48-57C-48-11 46-12 46 38M46-57C46-11-48-12-48 38" fill="none" stroke="#0bbcb1" stroke-width="6"/>
+  <path d="M-40-47H38M-25-31H23M-24 12H25M-40 29H39" fill="none" stroke="#053e4b" stroke-width="5"/>
+  </g>
+  <g transform="translate(99 180) rotate(0) scale(0.93)">
+  <path d="M9 10Q51 15 57 70V90H31Q29 59-9 49Z" fill="#afe8da" stroke="#053e4b" stroke-width="6"/>
+  <path d="M33 15C81-7 106 67 51 69Q29 68 25 38Z" fill="#0bbcb1" stroke="#053e4b" stroke-width="6"/>
+  <path d="M-82 20Q-102 9-86-18Q-90-46-60-55Q-47-83-22-75Q1-93 25-75Q55-80 64-54Q90-52 90-22Q113 15 72 27Q49 24 20 42Q-2 61-24 35Q-71 54-82 20Z" fill="#afe8da" stroke="#053e4b" stroke-width="6"/>
+  <path d="M-60-55Q-65-16-25-33Q4-47 16-75M29-22Q18-50 61-55M-83 19Q-58-17-38 1T-24 35M-4-14Q29-10 51-41M-9 24Q16-10 41 2T89-22M44 15Q55 7 71 14" fill="none" stroke="#053e4b" stroke-width="5"/>
+  <path d="M-34 7Q-24-16 0-6T38-13Q16 19-34 7Z" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  </g>
+  <text x="104" y="300" font-size="26" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Genetic risk</text>
+  <text x="340" y="43" font-size="26" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Threshold</text>
+  <path d="M224 30V239H460" fill="none" stroke="#053e4b" stroke-width="5"/>
+  <path d="M229 83H460" fill="none" stroke="#053e4b" stroke-width="4" stroke-dasharray="7 9"/>
+  <path d="M302 83V238M412 83V238" fill="none" stroke="#7aa9ac" stroke-width="4" stroke-dasharray="5 8"/>
+  <path d="M230 226Q270 222 302 83Q305 70 307 58" fill="none" stroke="#b8402e" stroke-width="8"/>
+  <path d="M230 226Q362 212 412 83L421 58" fill="none" stroke="#00786f" stroke-width="8"/>
+  <circle cx="302" cy="83" r="9" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="412" cy="83" r="9" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(302 239) rotate(0) scale(0.59)">
+  <circle cx="0" cy="0" r="38" fill="#fffefa" stroke="#053e4b" stroke-width="6"/>
+  <path d="M0-29v4M0 29v-4M-29 0h4M29 0h-4" fill="none" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(0 0) rotate(40) scale(1)">
+  <path d="M0 0V-24" fill="none" stroke="#ff8067" stroke-width="8"/>
+  </g>
+  <circle cx="0" cy="0" r="5" fill="#ff8067" stroke="#053e4b" stroke-width="3"/>
+  </g>
+  <g transform="translate(412 239) rotate(0) scale(0.59)">
+  <circle cx="0" cy="0" r="38" fill="#fffefa" stroke="#053e4b" stroke-width="6"/>
+  <path d="M0-29v4M0 29v-4M-29 0h4M29 0h-4" fill="none" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(0 0) rotate(138) scale(1)">
+  <path d="M0 0V-24" fill="none" stroke="#00786f" stroke-width="8"/>
+  </g>
+  <circle cx="0" cy="0" r="5" fill="#00786f" stroke="#053e4b" stroke-width="3"/>
+  </g>
+  <text x="348" y="300" font-size="26" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Time to cross</text>
+</svg>

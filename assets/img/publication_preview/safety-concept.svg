@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="1200" height="800" role="img" aria-labelledby="subject explanation" stroke-linejoin="round" stroke-linecap="round">
+  <title id="subject">Safety with limited memory</title>
+  <desc id="explanation">Only recent states are available to the controller. Possible future paths can stay safe or cross the safety boundary.</desc>
+  <rect width="480" height="320" fill="#fff9ef"/>
+  <rect x="20" y="79" width="440" height="183" rx="12" fill="#dcf5ed" stroke="none" stroke-width="6"/>
+  <rect x="20" y="36" width="440" height="44" rx="6" fill="#ffe3d8" stroke="none" stroke-width="6"/>
+  <path d="M20 79H460" fill="none" stroke="#b8402e" stroke-width="5" stroke-dasharray="11 11"/>
+  <text x="302" y="65" font-size="26" fill="#b8402e" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Safety limit</text>
+  <path d="M206 23V266" fill="none" stroke="#053e4b" stroke-width="3" stroke-dasharray="5 9"/>
+  <text x="206" y="307" font-size="25" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Now</text>
+  <path d="M25 170Q42 142 58 176T96 188" fill="none" stroke="#7aa9ac" stroke-width="8" stroke-dasharray="4 12"/>
+  <path d="M96 188C123 130 130 227 165 180S190 181 206 158" fill="none" stroke="#053e4b" stroke-width="8"/>
+  <circle cx="96" cy="188" r="7" fill="#fffefa" stroke="#053e4b" stroke-width="4"/>
+  <circle cx="165" cy="180" r="7" fill="#fffefa" stroke="#053e4b" stroke-width="4"/>
+  <path d="M206 158C252 126 257 176 286 135S331 172 362 107S419 68 449 27" fill="none" stroke="#b8402e" stroke-width="7"/>
+  <path d="M206 158C243 167 264 203 295 161S365 177 394 147S431 159 449 130" fill="none" stroke="#00786f" stroke-width="7"/>
+  <path d="M206 158C244 183 256 244 291 214S365 253 396 210S426 222 449 212" fill="none" stroke="#0bbcb1" stroke-width="7"/>
+  <circle cx="206" cy="158" r="11" fill="#fffefa" stroke="#053e4b" stroke-width="6"/>
+  <g transform="translate(447 29) rotate(0) scale(0.85)">
+  <circle cx="0" cy="0" r="22" fill="#ff8067" stroke="#053e4b" stroke-width="4"/>
+  <path d="M-8-8L8 8M-8 8L8-8" fill="none" stroke="#fffefa" stroke-width="5"/>
+  </g>
+  <g transform="translate(447 130) rotate(0) scale(0.85)">
+  <circle cx="0" cy="0" r="22" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <path d="M-10 0L-3 7 11-8" fill="none" stroke="#fffefa" stroke-width="5"/>
+  </g>
+  <g transform="translate(447 212) rotate(0) scale(0.85)">
+  <circle cx="0" cy="0" r="22" fill="#0bbcb1" stroke="#053e4b" stroke-width="4"/>
+  <path d="M-10 0L-3 7 11-8" fill="none" stroke="#fffefa" stroke-width="5"/>
+  </g>
+  <g transform="translate(108 79) rotate(0) scale(1)">
+  <path d="M0-59Q28-39 58-37Q60 41 0 66Q-60 41-58-37Q-28-39 0-59Z" fill="#afe8da" stroke="#053e4b" stroke-width="6"/>
+  <g transform="translate(0 0) rotate(0) scale(0.94)">
+  <circle cx="0" cy="0" r="38" fill="#fffefa" stroke="#053e4b" stroke-width="6"/>
+  <path d="M0-29v4M0 29v-4M-29 0h4M29 0h-4" fill="none" stroke="#053e4b" stroke-width="4"/>
+  <g transform="translate(0 0) rotate(48) scale(1)">
+  <path d="M0 0V-24" fill="none" stroke="#ff8067" stroke-width="8"/>
+  </g>
+  <circle cx="0" cy="0" r="5" fill="#ff8067" stroke="#053e4b" stroke-width="3"/>
+  </g>
+  <path d="M0 0L-17-7" fill="none" stroke="#053e4b" stroke-width="5"/>
+  </g>
+  <text x="90" y="247" font-size="26" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">History</text>
+  <text x="353" y="307" font-size="25" fill="#053e4b" text-anchor="middle" font-weight="700" font-family="Arial, Helvetica, sans-serif">Possible paths</text>
+</svg>
