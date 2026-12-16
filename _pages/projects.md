@@ -14,8 +14,8 @@ _styles: |
 ---
 
 <section class="topic-row">
-  <a href="{{ '/assets/img/publication_preview/multiplex.webp' | relative_url }}" aria-label="View full figure for opinion trajectories at three network switching intervals">
-    <img src="{{ '/assets/img/publication_preview/multiplex.webp' | relative_url }}" alt="Opinion trajectories at three network switching intervals">
+  <a href="{{ '/assets/img/publication_preview/multiplex.webp' | relative_url }}" aria-label="View the full network diagram">
+    <img src="{{ '/assets/img/publication_preview/multiplex.webp' | relative_url }}" alt="Network of interconnected agents">
   </a>
   <div>
     <h2>Network dynamics</h2>
