@@ -68,6 +68,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-am-joining-carnegie-mellon-university-as-a-phd-student-in-electrical-and-computer-engineering",
           title: 'I am joining Carnegie Mellon University as a PhD student in Electrical and...',
           description: "",
+          section: "News",},{id: "news-our-paper-was-accepted-at-iclr-2027-safety-certificates-for-fractional-order-systems",
+          title: 'Our paper was accepted at ICLR 2027: Safety Certificates for Fractional-Order Systems.',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
