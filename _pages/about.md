@@ -27,20 +27,19 @@ latest_posts:
   limit: 3
 ---
 
-I am a Ph.D. student in Electrical and Computer Engineering at [Carnegie Mellon University](https://www.cmu.edu/). I studied mathematics and economics at National Taiwan University.
+I am a Ph.D. student in Electrical and Computer Engineering at [Carnegie Mellon University](https://www.cmu.edu/), where I study the control-theoretic foundations of machine learning. I received my undergraduate degrees in mathematics and economics from National Taiwan University.
 
-My research interests span probability, econometrics, control theory, and machine learning. I am particularly interested in how past events and interactions shape collective behavior, and how we can make reliable decisions when we observe only part of a system.
+My research interests lie at the intersection of **statistical inference, econometrics, and decision-making under uncertainty**. I draw on probability, stochastic control, and machine learning to study feedback in economic and financial systems.
 
 [Curriculum vitae (PDF)]({{ '/assets/pdf/CV.pdf' | relative_url }})
 
 ## Research
 
-Here are some of the questions I have worked on across these fields.
+**Feedback in financial networks.** When two banks suffer losses in succession, how can we distinguish contagion from exposure to a persistent common shock? I am interested in using high-dimensional factor models to detect structural breaks in the relationships among financial institutions.
 
-- **Network dynamics.** How does switching between online and in-person interactions affect whether people reach consensus and how quickly they do so?
-- **Econometrics.** How can we distinguish inefficiency from random variation when evaluating firms, and how sensitive are the estimates to distributional assumptions?
-- **Mathematical finance.** How does the clustering of market shocks affect the prices of European options?
-- **Stochastic control.** How can we bound the probability of a safety violation when a system has long memory but only part of its history is available?
+**Adaptive decision-making.** A firm learns about demand from sales at the prices it sets. How can it update its pricing policy when each decision shapes the data it observes next? My goal is to develop interpretable, tree-based decision rules that retain finite-sample performance guarantees as the data distribution changes.
+
+My projects span [econometrics]({{ '/projects/' | relative_url }}#econometrics), [network dynamics]({{ '/projects/' | relative_url }}#networks), [mathematical finance]({{ '/projects/' | relative_url }}#finance), and [stochastic control]({{ '/projects/' | relative_url }}#control).
 
 ## Education
 
