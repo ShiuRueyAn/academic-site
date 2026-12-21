@@ -9,12 +9,11 @@ last_name: Shiu
 contact_note: >
   Feel free to reach out via email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ruey-An Shiu (徐睿安), Ph.D. student at Carnegie Mellon University.
-  Research in statistical inference, econometrics, and decision-making under uncertainty.
+  Personal academic homepage of Ruey-An Shiu (徐睿安), Ph.D. student in Electrical and Computer Engineering at Carnegie Mellon University.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: statistical inference, econometrics, machine learning, stochastic control, financial mathematics, network dynamics, decision-making under uncertainty
+keywords: applied mathematics, game theory, stochastic processes, financial mathematics, dynamical systems
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 📐 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
