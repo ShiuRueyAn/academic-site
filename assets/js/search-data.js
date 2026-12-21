@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "Research",
-          description: "Statistical inference, econometrics, and decision-making under uncertainty.",
+          description: "Selected projects in probability, economics, and control.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/academic-site/projects/";
