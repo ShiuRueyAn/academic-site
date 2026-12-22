@@ -203,6 +203,9 @@
       {% if entry.arxiv %}
         <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
       {% endif %}
+      {% if entry.url and entry.url_label %}
+        <a href="{{ entry.url | escape }}" class="btn btn-sm z-depth-0" role="button">{{ entry.url_label | escape }}</a>
+      {% endif %}
       {% if entry.hal %}
         <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0" role="button">HAL</a>
       {% endif %}
