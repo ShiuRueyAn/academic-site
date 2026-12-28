@@ -9,14 +9,7 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/academic-site/";
     },
-  },{id: "nav-research",
-          title: "Research",
-          description: "Selected projects in probability, economics, and control.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/academic-site/projects/";
-          },
-        },{id: "nav-publications",
+  },{id: "nav-publications",
           title: "Publications",
           description: "Journal articles, preprints, ongoing research, and conference presentations.",
           section: "Navigation",
