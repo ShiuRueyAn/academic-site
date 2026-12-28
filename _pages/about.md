@@ -29,18 +29,18 @@ latest_posts:
 
 I am a Ph.D. student in Electrical and Computer Engineering at [Carnegie Mellon University](https://www.cmu.edu/). I studied mathematics and economics at National Taiwan University.
 
-My research interests span probability, econometrics, control theory, and machine learning. I am particularly interested in how past events and interactions shape collective behavior, and how we can make reliable decisions when we observe only part of a system.
+I am particularly interested in how past events and interactions shape collective behavior, and how we can make reliable decisions when we observe only part of a system.
 
 [Curriculum vitae (PDF)]({{ '/assets/pdf/CV.pdf' | relative_url }})
 
 ## Research
 
-Here are some of the questions I have worked on across these fields.
+My research interests span machine learning, statistics, applied probability, optimization, and control theory. Below are some of the questions I have explored.
 
-- **Network dynamics.** How does switching between online and in-person interactions affect whether people reach consensus and how quickly they do so?
-- **Econometrics.** How can we distinguish inefficiency from random variation when evaluating firms, and how sensitive are the estimates to distributional assumptions?
-- **Mathematical finance.** How does the clustering of market shocks affect the prices of European options?
-- **Stochastic control.** How can we bound the probability of a safety violation when a system has long memory but only part of its history is available?
+- **Statistics and Machine Learning.** How can we uncover hidden structures in complex data and develop reliable learning and inference methods under model uncertainty?
+- **Probability and Financial Mathematics.** How do stochastic dependence, temporal memory, and extreme events shape the evolution of financial systems?
+- **Dynamical Systems and Control.** How do nonlinear interactions and feedback mechanisms govern the stability, synchronization, and long-term behavior of complex systems? How can we design interventions to influence their evolution?
+- **Game Theory and Multi-Agent Systems.** How do individual incentives, strategic interactions, and network structures give rise to collective behavior?
 
 ## Education
 
