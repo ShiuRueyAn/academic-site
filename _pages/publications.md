@@ -14,13 +14,10 @@ nav_order: 2
 <h2 class="year">Journal articles</h2>
 {% bibliography -q @*[type=journal]* %}
 
-<h2 class="year">Preprints</h2>
-{% bibliography -q @*[type=preprint]* %}
-
-<h2 class="year">Manuscripts and work in progress</h2>
-{% bibliography -q @*[type=working]* %}
-
 <h2 class="year">Conference papers and presentations</h2>
 {% bibliography -q @*[type=conference]* %}
+
+<h2 class="year">Preprints and working papers</h2>
+{% bibliography -q @*[type!=journal && type!=conference]* %}
 
 </div>
